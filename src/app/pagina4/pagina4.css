@@ -1,0 +1,44 @@
+.how-it-works {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: Arial, sans-serif;
+}
+
+.how-it-works h2 {
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.steps {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.step {
+  flex: 1;
+  text-align: center;
+}
+
+.step img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.step h3 {
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.step p {
+  font-weight: 400;
+  font-size: 14px;
+  color: #555;
+}
